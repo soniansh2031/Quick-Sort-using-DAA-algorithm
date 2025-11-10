@@ -1,0 +1,2 @@
+# QuickSort Project Requirements
+# Python 3.x with Tkinter (usually included in standard Python installation)
